@@ -1,0 +1,200 @@
+# Rust
+/target/
+**/target/
+Cargo.lock
+*.pdb
+
+# System and user directories (not part of project)
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.lesshst
+.claude/
+.cargo/
+.rustup/
+.npm/
+.ssh/
+.claude.json
+.sudo_as_admin_successful
+
+# Cargo registry and cache
+.cargo/registry/
+.cargo/cache/
+.cargo/.package-cache*
+.cargo/.global-cache
+
+# Build artifacts
+/api-simple/target/
+/core/target/
+/contracts/target/
+/smart-contract-sdk/target/
+/examples/contracts/*/target/
+
+# Rust backups
+**/*.rs.bk
+*.orig
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/core-banking/logs/
+logs/
+log/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Production deployment artifacts
+/tmp/core-banking/
+production.conf
+*.service
+
+# WASM build artifacts
+*.wasm
+*.wat
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+backups/
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# OS generated files
+.DS_Store?
+ehthumbs.db
+Icon?
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Coverage reports
+lcov.info
+coverage/
+*.gcno
+*.gcda
+
+# Benchmarks
+criterion/
+
+# Documentation build
+book/
+target/doc/
+
+# Package manager lockfiles (keep Cargo.lock for applications)
+# Cargo.lock  # Uncomment if this is a library
+
+# Local configuration
+config.local.toml
+settings.local.json
+
+# Test artifacts
+test-results/
+*.tap
+
+# Profiling
+*.prof
+perf.data*
+
+# Security
+secrets.toml
+private_keys/
+*.priv
+
+# Development scripts
+dev-setup.sh
+local-*.sh
+
+# Backup files
+*.bak
+*.backup
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+Session.vim
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
