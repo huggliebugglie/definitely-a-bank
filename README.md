@@ -1,4 +1,4 @@
-# 🏦 Core Banking Platform
+# 🏦 Core Banking Platform (SATIRE)
 
 [![Rust](https://img.shields.io/badge/rust-1.82+-orange.svg)](https://www.rust-lang.org/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
